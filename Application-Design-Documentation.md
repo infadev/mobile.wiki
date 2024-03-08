@@ -9,6 +9,10 @@ The last entity is Booking where booking information is stored. BookingId, Emplo
 
 The code in such a way service layer for business logic, a facade layer which creates a facade for the repository layer. Rest of the code is self-explanatory. 
 
+<img width="863" alt="Screenshot 2024-03-07 at 7 42 23 PM" src="https://github.com/infadev/mobile/assets/57114635/89e650f8-c002-4660-a61e-244087271d63">
+
+
+
 
 
 
