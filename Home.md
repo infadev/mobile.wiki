@@ -17,4 +17,9 @@ There are few functionality provided in this application.
 * Mobile - List, Add, Delete Mobile Details
 * Bookings- Reserve mobile for user, release, view reserved mobiles etc.
 
+<img width="1235" alt="Screenshot 2024-03-07 at 7 48 37 PM" src="https://github.com/infadev/mobile/assets/57114635/159fbd2f-b93d-49f1-bbf2-b54dd42b65ca">
+
+
+
+
 
